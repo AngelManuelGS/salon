@@ -1,0 +1,1524 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Salón La Ceiba · Eventos en Pinotepa Nacional, Oaxaca</title>
+  <meta name="description" content="Salón de eventos en Santiago Pinotepa Nacional. Bodas, XV años, graduaciones, cumpleaños, eventos corporativos. Hasta 350 personas. Cotiza por WhatsApp.">
+  <meta name="theme-color" content="#2E0A18">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;900&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <style>
+  /* ══════════════════════════════════
+     VARIABLES
+  ══════════════════════════════════ */
+  :root {
+    --burg:       #3B0B1A;
+    --burg-mid:   #5A1428;
+    --burg-light: #7A1D38;
+    --gold:       #C9A14A;
+    --gold-light: #E2BC6E;
+    --gold-pale:  #F9F3E6;
+    --champagne:  #F5EDD4;
+    --ivory:      #FDFAF4;
+    --white:      #FFFFFF;
+    --charcoal:   #1A0A10;
+    --text:       #2E1019;
+    --muted:      #7A5060;
+    --border:     rgba(201,161,74,0.18);
+    --border2:    rgba(58,11,26,0.10);
+    --shadow:     0 4px 28px rgba(58,11,26,0.12);
+    --shadow-lg:  0 14px 60px rgba(58,11,26,0.20);
+    --shadow-xl:  0 24px 80px rgba(58,11,26,0.28);
+    --glow-gold:  0 0 28px rgba(201,161,74,0.28);
+    --r:          12px;
+    --r-sm:       7px;
+    --r-pill:     100px;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Lato', sans-serif;
+    background: var(--ivory);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img { display: block; max-width: 100%; }
+  a   { text-decoration: none; color: inherit; }
+
+  /* ══════════════════════════════════
+     UTILS
+  ══════════════════════════════════ */
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: 'Cinzel', serif; font-size: 0.58rem; font-weight: 500;
+    letter-spacing: 0.30em; text-transform: uppercase; color: var(--gold);
+  }
+  .eyebrow::before, .eyebrow::after {
+    content: ''; display: block; width: 18px; height: 1px;
+    background: var(--gold); opacity: 0.6;
+  }
+
+  .sec-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.9rem, 4.5vw, 3rem);
+    font-weight: 500; line-height: 1.2;
+    color: var(--burg);
+  }
+  .sec-title em { font-style: italic; color: var(--gold); font-family: 'Lato', sans-serif; font-weight: 300; letter-spacing: 0.06em; }
+  .sec-title.light { color: var(--champagne); }
+  .sec-title.light em { color: var(--gold-light); }
+
+  .body-text { font-size: 0.93rem; line-height: 1.88; color: var(--muted); font-weight: 300; }
+
+  .gold-rule { display: flex; align-items: center; gap: 12px; margin: 14px 0 26px; }
+  .gold-rule::before, .gold-rule::after { content: ''; flex: 1; max-width: 44px; height: 1px; background: var(--gold); opacity: 0.5; }
+  .gold-rule-diamond { color: var(--gold); font-size: 0.7rem; }
+  .gold-rule.center { justify-content: center; }
+
+  /* Buttons */
+  .btn-gold {
+    display: inline-flex; align-items: center; gap: 9px;
+    padding: 14px 32px; background: var(--gold); color: var(--charcoal);
+    font-family: 'Cinzel', serif; font-size: 0.72rem; font-weight: 600;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    border-radius: var(--r-pill); border: none; cursor: pointer;
+    box-shadow: 0 4px 20px rgba(201,161,74,0.40);
+    transition: background .2s, transform .15s, box-shadow .2s;
+  }
+  .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(201,161,74,0.55); }
+  .btn-gold:active { transform: scale(.97); }
+
+  .btn-burg {
+    display: inline-flex; align-items: center; gap: 9px;
+    padding: 13px 28px; background: var(--burg); color: var(--gold-light);
+    font-family: 'Cinzel', serif; font-size: 0.72rem; font-weight: 600;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    border-radius: var(--r-pill); border: none; cursor: pointer;
+    transition: background .2s, transform .15s;
+  }
+  .btn-burg:hover { background: var(--burg-mid); transform: translateY(-2px); }
+
+  .btn-outline {
+    display: inline-flex; align-items: center; gap: 9px;
+    padding: 13px 28px; background: transparent; color: var(--champagne);
+    font-family: 'Cinzel', serif; font-size: 0.72rem; font-weight: 500;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    border-radius: var(--r-pill); border: 1px solid rgba(245,237,212,0.35);
+    cursor: pointer; transition: border-color .2s, background .2s, color .2s;
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold-light); background: rgba(201,161,74,0.08); }
+
+  .btn-wa {
+    display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+    padding: 14px 20px; background: #25D366; color: white; width: 100%;
+    font-family: 'Cinzel', serif; font-size: 0.72rem; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    border-radius: var(--r-pill); border: none; cursor: pointer;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+    transition: background .2s, transform .15s;
+  }
+  .btn-wa:hover { background: #1aa850; transform: translateY(-2px); }
+  .btn-wa svg { width: 17px; height: 17px; }
+
+  /* ══════════════════════════════════
+     NAVBAR
+  ══════════════════════════════════ */
+  .nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 900;
+    height: 68px; display: flex; align-items: center; justify-content: space-between;
+    padding: 0 26px;
+    transition: background .35s, box-shadow .35s;
+  }
+  .nav.scrolled {
+    background: rgba(46,10,24,0.96);
+    backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 2px 30px rgba(0,0,0,0.4);
+  }
+  .nav-logo { display: flex; flex-direction: column; gap: 0; }
+  .nav-logo-name {
+    font-family: 'Cinzel', serif;
+    font-size: 1.18rem; font-weight: 700;
+    color: var(--champagne); letter-spacing: 0.08em; line-height: 1.1;
+  }
+  .nav-logo-name em { font-style: normal; color: var(--gold); }
+  .nav-logo-sub {
+    font-family: 'Lato', sans-serif;
+    font-size: 0.52rem; font-weight: 300; letter-spacing: 0.22em;
+    text-transform: uppercase; color: rgba(245,237,212,0.42);
+  }
+  .nav-links { list-style: none; display: flex; align-items: center; gap: 26px; }
+  .nav-links a {
+    font-family: 'Cinzel', serif; font-size: 0.68rem; font-weight: 500;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: rgba(245,237,212,0.68); transition: color .2s;
+  }
+  .nav-links a:hover { color: var(--gold-light); }
+  .nav-cta {
+    padding: 8px 18px !important; background: var(--gold) !important;
+    color: var(--charcoal) !important; font-weight: 700 !important;
+    border-radius: var(--r-pill); box-shadow: var(--glow-gold);
+  }
+  .nav-cta:hover { background: var(--gold-light) !important; }
+  .nav-ham { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; }
+  .nav-ham span { width: 22px; height: 1.5px; background: var(--champagne); border-radius: 2px; transition: all .25s; }
+  .mob-menu {
+    display: none; position: fixed; top: 68px; left: 0; right: 0;
+    background: rgba(46,10,24,0.97); backdrop-filter: blur(20px);
+    padding: 14px 18px 24px; z-index: 899;
+    border-bottom: 1px solid rgba(201,161,74,0.2);
+  }
+  .mob-menu.open { display: flex; flex-direction: column; gap: 4px; }
+  .mob-menu a {
+    padding: 12px 14px; font-family: 'Cinzel', serif; font-size: 0.75rem;
+    font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+    color: rgba(245,237,212,0.75); border-radius: var(--r-sm);
+    transition: background .15s, color .15s;
+  }
+  .mob-menu a:hover { background: rgba(201,161,74,0.10); color: var(--gold-light); }
+  .mob-menu .m-cta { margin-top: 8px; text-align: center; background: var(--gold); color: var(--charcoal) !important; font-weight: 700; border-radius: var(--r-pill); }
+
+  /* ══════════════════════════════════
+     HERO
+  ══════════════════════════════════ */
+  .hero { min-height: 100svh; position: relative; overflow: hidden; }
+  .hero-slides { position: absolute; inset: 0; }
+  .hero-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.5s ease; }
+  .hero-slide.active { opacity: 1; }
+  .hero-slide img {
+    width: 100%; height: 100%; object-fit: cover; object-position: center 40%;
+    filter: brightness(0.32) saturate(0.9);
+  }
+  .hero-slide.active img { animation: heroZoom 12s ease-in-out forwards; }
+  @keyframes heroZoom { from { transform: scale(1.05); } to { transform: scale(1.11); } }
+
+  /* Art Deco overlay pattern */
+  .hero-deco {
+    position: absolute; inset: 0; pointer-events: none;
+    background:
+      linear-gradient(to bottom, rgba(46,10,24,0.55) 0%, transparent 30%, transparent 60%, rgba(46,10,24,0.85) 100%),
+      repeating-linear-gradient(45deg, transparent, transparent 34px, rgba(201,161,74,0.03) 34px, rgba(201,161,74,0.03) 35px);
+  }
+
+  /* corner ornaments */
+  .corner-tl, .corner-tr, .corner-bl, .corner-br {
+    position: absolute; width: 80px; height: 80px; pointer-events: none; z-index: 2;
+    opacity: 0; animation: fadeIn 1s 1.5s both;
+  }
+  .corner-tl { top: 20px; left: 20px; border-top: 1px solid rgba(201,161,74,0.4); border-left: 1px solid rgba(201,161,74,0.4); }
+  .corner-tr { top: 20px; right: 20px; border-top: 1px solid rgba(201,161,74,0.4); border-right: 1px solid rgba(201,161,74,0.4); }
+  .corner-bl { bottom: 20px; left: 20px; border-bottom: 1px solid rgba(201,161,74,0.4); border-left: 1px solid rgba(201,161,74,0.4); }
+  .corner-br { bottom: 20px; right: 20px; border-bottom: 1px solid rgba(201,161,74,0.4); border-right: 1px solid rgba(201,161,74,0.4); }
+
+  .hero-content {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center;
+    padding: 90px 20px 60px; z-index: 3;
+  }
+  .hero-eyebrow {
+    font-family: 'Cinzel', serif; font-size: 0.6rem; font-weight: 500;
+    letter-spacing: 0.4em; text-transform: uppercase; color: var(--gold);
+    margin-bottom: 20px; opacity: 0; animation: riseIn .8s .3s both;
+  }
+  .hero-h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(3.2rem, 9vw, 7rem);
+    font-weight: 900; line-height: 0.95; letter-spacing: 0.04em;
+    color: var(--champagne);
+    opacity: 0; animation: riseIn .8s .5s both;
+  }
+  .hero-h1 .sub-name { display: block; font-weight: 400; font-size: 0.5em; letter-spacing: 0.25em; color: var(--gold-light); margin-top: 8px; }
+  .hero-divider {
+    display: flex; align-items: center; gap: 14px; margin: 20px 0;
+    opacity: 0; animation: riseIn .8s .7s both;
+  }
+  .hero-divider::before, .hero-divider::after { content: ''; width: 60px; height: 1px; background: rgba(201,161,74,0.5); display: block; }
+  .hero-divider-ico { color: var(--gold); font-size: 0.9rem; letter-spacing: 5px; }
+  .hero-sub {
+    font-family: 'Lato', sans-serif; font-style: italic; font-weight: 300;
+    font-size: clamp(0.95rem, 2vw, 1.15rem); color: rgba(245,237,212,0.68);
+    max-width: 560px; line-height: 1.75;
+    opacity: 0; animation: riseIn .8s .9s both;
+  }
+  .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; opacity: 0; animation: riseIn .8s 1.1s both; }
+
+  /* Event type pills */
+  .hero-types {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+    margin-top: 26px; opacity: 0; animation: riseIn .8s 1.3s both;
+  }
+  .htype {
+    padding: 7px 16px; border-radius: var(--r-pill);
+    font-family: 'Lato', sans-serif; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.07em;
+    background: rgba(201,161,74,0.12); border: 1px solid rgba(201,161,74,0.3);
+    color: var(--gold-light); cursor: pointer; transition: all .2s;
+  }
+  .htype:hover, .htype.active { background: var(--gold); color: var(--charcoal); border-color: var(--gold); }
+
+  /* slide controls */
+  .hero-inds { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); display: flex; gap: 8px; z-index: 4; }
+  .hi { width: 24px; height: 2px; border-radius: 2px; background: rgba(245,237,212,0.3); cursor: pointer; transition: background .3s, width .3s; }
+  .hi.active { background: var(--gold); width: 44px; box-shadow: var(--glow-gold); }
+  .hero-arr { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; background: rgba(201,161,74,0.12); border: 1px solid rgba(201,161,74,0.3); color: var(--gold-light); font-size: 1.3rem; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 4; transition: background .2s; }
+  .hero-arr:hover { background: rgba(201,161,74,0.25); }
+  .arr-prev { left: 16px; }
+  .arr-next { right: 16px; }
+
+  @keyframes riseIn  { from { opacity:0; transform: translateY(18px); } to { opacity:1; transform: translateY(0); } }
+  @keyframes fadeIn  { from { opacity:0; } to { opacity:1; } }
+
+  /* ══════════════════════════════════
+     STRIP — event types
+  ══════════════════════════════════ */
+  .strip { background: var(--gold); overflow: hidden; padding: 13px 0; }
+  .strip-track { display: flex; gap: 40px; width: max-content; animation: stripScroll 28s linear infinite; }
+  .strip-item { display: flex; align-items: center; gap: 10px; font-family: 'Cinzel', serif; font-size: 0.66rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--charcoal); white-space: nowrap; }
+  .strip-sep { opacity: 0.4; font-size: 0.8rem; }
+  @keyframes stripScroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* ══════════════════════════════════
+     TIPOS DE EVENTO
+  ══════════════════════════════════ */
+  .events-section { padding: 90px 0; background: var(--ivory); }
+  .events-head { text-align: center; margin-bottom: 52px; }
+  .events-head .body-text { max-width: 520px; margin: 10px auto 0; }
+  .events-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .ev-card {
+    position: relative; border-radius: 16px; overflow: hidden;
+    height: 320px; cursor: pointer;
+    transition: transform .28s, box-shadow .28s;
+  }
+  .ev-card:hover { transform: translateY(-8px) scale(1.01); box-shadow: var(--shadow-xl); }
+  .ev-card img { width: 100%; height: 100%; object-fit: cover; filter: brightness(0.42) saturate(0.85); transition: transform .6s, filter .4s; }
+  .ev-card:hover img { transform: scale(1.08); filter: brightness(0.52) saturate(1); }
+  .ev-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(46,10,24,0.92) 0%, rgba(46,10,24,0.2) 55%, transparent 100%);
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 24px 22px;
+  }
+  .ev-ico { font-size: 2rem; margin-bottom: 8px; }
+  .ev-type { font-family: 'Cinzel', serif; font-size: 0.56rem; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+  .ev-name { font-family: 'Cinzel', serif; font-size: 1.25rem; font-weight: 700; color: var(--champagne); margin-bottom: 8px; line-height: 1.2; }
+  .ev-desc { font-size: 0.75rem; font-weight: 300; color: rgba(245,237,212,0.6); line-height: 1.55; margin-bottom: 14px; }
+  .ev-cap {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-family: 'Lato', sans-serif; font-size: 0.67rem; font-weight: 700;
+    background: rgba(201,161,74,0.2); border: 1px solid rgba(201,161,74,0.35);
+    color: var(--gold-light); padding: 4px 11px; border-radius: 20px;
+  }
+
+  /* ══════════════════════════════════
+     ESPACIOS
+  ══════════════════════════════════ */
+  .spaces { padding: 90px 0; background: var(--champagne); }
+  .spaces-head { text-align: center; margin-bottom: 50px; }
+  .spaces-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .space-card {
+    background: var(--ivory); border: 1px solid var(--border);
+    border-radius: 16px; overflow: hidden; box-shadow: var(--shadow);
+    transition: transform .25s, box-shadow .25s;
+  }
+  .space-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+  .space-img { height: 200px; overflow: hidden; position: relative; }
+  .space-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+  .space-card:hover .space-img img { transform: scale(1.07); }
+  .space-img-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(46,10,24,0.5) 0%, transparent 55%); }
+  .space-badge {
+    position: absolute; top: 12px; right: 12px;
+    background: var(--gold); color: var(--charcoal);
+    font-family: 'Cinzel', serif; font-size: 0.58rem; font-weight: 700; letter-spacing: 0.1em;
+    padding: 4px 11px; border-radius: var(--r-pill);
+  }
+  .space-body { padding: 22px; }
+  .space-name { font-family: 'Cinzel', serif; font-size: 1.1rem; font-weight: 600; color: var(--burg); margin-bottom: 8px; }
+  .space-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.65; margin-bottom: 16px; }
+  .space-specs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 16px; }
+  .spec-item { display: flex; align-items: center; gap: 7px; font-size: 0.72rem; color: var(--muted); }
+  .spec-ico { font-size: 1rem; flex-shrink: 0; }
+  .spec-txt strong { display: block; font-size: 0.75rem; font-weight: 700; color: var(--burg); }
+  .spec-txt span   { font-size: 0.65rem; color: var(--muted); }
+  .space-amenities { display: flex; flex-wrap: wrap; gap: 5px; }
+  .amen-tag { font-size: 0.62rem; font-weight: 700; padding: 3px 9px; border-radius: 20px; background: rgba(201,161,74,0.12); color: var(--gold); border: 1px solid var(--border); }
+
+  /* ══════════════════════════════════
+     PAQUETES
+  ══════════════════════════════════ */
+  .packages { padding: 90px 0; background: var(--burg); position: relative; overflow: hidden; }
+  .packages::before { content: ''; position: absolute; top: -100px; left: -100px; width: 500px; height: 500px; border-radius: 50%; background: radial-gradient(circle, rgba(201,161,74,0.08) 0%, transparent 70%); pointer-events: none; }
+  .packages-head { text-align: center; margin-bottom: 50px; }
+  .packages-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .pkg-card {
+    background: rgba(245,237,212,0.04); border: 1px solid rgba(201,161,74,0.18);
+    border-radius: 16px; overflow: hidden;
+    display: flex; flex-direction: column;
+    transition: transform .25s, border-color .25s, box-shadow .25s;
+    position: relative;
+  }
+  .pkg-card:hover { transform: translateY(-8px); border-color: rgba(201,161,74,0.45); box-shadow: 0 0 40px rgba(201,161,74,0.10); }
+  .pkg-card.featured { border-color: var(--gold); box-shadow: 0 0 30px rgba(201,161,74,0.15); }
+  .pkg-card.featured::before {
+    content: '✦ MÁS ELEGIDO ✦';
+    position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+    background: var(--gold); color: var(--charcoal);
+    font-family: 'Cinzel', serif; font-size: 0.52rem; font-weight: 700; letter-spacing: 0.18em;
+    padding: 5px 18px; border-radius: 0 0 10px 10px; white-space: nowrap;
+  }
+  .pkg-img { height: 160px; overflow: hidden; position: relative; }
+  .pkg-img img { width: 100%; height: 100%; object-fit: cover; filter: brightness(0.5) saturate(0.7); transition: transform .5s; }
+  .pkg-card:hover .pkg-img img { transform: scale(1.07); }
+  .pkg-img-ov { position: absolute; inset: 0; background: linear-gradient(to top, var(--burg) 0%, transparent 55%); }
+  .pkg-body { padding: 22px; flex: 1; display: flex; flex-direction: column; }
+  .pkg-name { font-family: 'Cinzel', serif; font-size: 1.3rem; font-weight: 700; color: var(--champagne); margin-bottom: 6px; }
+  .pkg-sub { font-size: 0.7rem; font-weight: 300; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 16px; }
+  .pkg-features { display: flex; flex-direction: column; gap: 9px; margin-bottom: 20px; flex: 1; }
+  .pf { display: flex; align-items: flex-start; gap: 9px; font-size: 0.78rem; color: rgba(245,237,212,0.65); font-weight: 300; }
+  .pf-check { color: var(--gold); flex-shrink: 0; font-size: 0.8rem; }
+  .pf-no { color: rgba(245,237,212,0.28) !important; text-decoration: line-through; }
+  .pf-no .pf-check { color: rgba(245,237,212,0.25); }
+  .pkg-footer { padding-top: 18px; border-top: 1px solid rgba(201,161,74,0.15); }
+  .pkg-price { display: flex; align-items: baseline; gap: 5px; margin-bottom: 14px; }
+  .pkg-price-num { font-family: 'Cinzel', serif; font-size: 2.4rem; font-weight: 700; color: var(--gold); line-height: 1; text-shadow: var(--glow-gold); }
+  .pkg-price-per { font-size: 0.72rem; font-weight: 300; color: rgba(245,237,212,0.45); }
+  .btn-pkg {
+    width: 100%; padding: 13px; border-radius: var(--r-pill); border: none; cursor: pointer;
+    font-family: 'Cinzel', serif; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+    transition: all .2s;
+  }
+  .btn-pkg.primary { background: var(--gold); color: var(--charcoal); box-shadow: 0 4px 18px rgba(201,161,74,0.35); }
+  .btn-pkg.primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+  .btn-pkg.secondary { background: transparent; color: var(--gold-light); border: 1px solid rgba(201,161,74,0.3); }
+  .btn-pkg.secondary:hover { background: rgba(201,161,74,0.1); border-color: var(--gold); }
+  .pkg-note { font-size: 0.67rem; color: rgba(245,237,212,0.35); text-align: center; margin-top: 8px; }
+
+  /* ══════════════════════════════════
+     SERVICIOS ADICIONALES
+  ══════════════════════════════════ */
+  .addons { padding: 90px 0; background: var(--ivory); }
+  .addons-head { text-align: center; margin-bottom: 48px; }
+  .addons-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .addon-card {
+    background: var(--ivory); border: 1px solid var(--border);
+    border-radius: var(--r); padding: 24px 20px; text-align: center;
+    transition: transform .22s, box-shadow .22s, border-color .22s;
+    cursor: default;
+  }
+  .addon-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: rgba(201,161,74,0.35); }
+  .addon-ico { font-size: 2.2rem; margin-bottom: 12px; display: block; }
+  .addon-name { font-family: 'Cinzel', serif; font-size: 0.88rem; font-weight: 600; color: var(--burg); margin-bottom: 8px; }
+  .addon-desc { font-size: 0.74rem; color: var(--muted); line-height: 1.6; margin-bottom: 14px; }
+  .addon-price { font-family: 'Cinzel', serif; font-size: 1.15rem; font-weight: 600; color: var(--gold); }
+  .addon-price small { font-family: 'Lato', sans-serif; font-size: 0.62rem; font-weight: 300; color: var(--muted); }
+
+  /* ══════════════════════════════════
+     GALERÍA
+  ══════════════════════════════════ */
+  .gallery { padding: 90px 0; background: var(--champagne); }
+  .gallery-head { text-align: center; margin-bottom: 38px; }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 200px 200px;
+    gap: 10px;
+  }
+  .g-item { border-radius: var(--r-sm); overflow: hidden; cursor: pointer; position: relative; }
+  .g-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .55s, filter .3s; }
+  .g-item:hover img { transform: scale(1.07); filter: brightness(0.75); }
+  .g-ov { position: absolute; inset: 0; background: linear-gradient(to top, rgba(46,10,24,0.8) 0%, transparent 50%); opacity: 0; transition: opacity .3s; display: flex; align-items: flex-end; padding: 12px; }
+  .g-item:hover .g-ov { opacity: 1; }
+  .g-lab { font-family: 'Cinzel', serif; font-size: 0.6rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-light); }
+  .g-item.wide { grid-column: span 2; }
+  .g-item.tall { grid-row: span 2; }
+  .lb { position: fixed; inset: 0; z-index: 2000; background: rgba(20,5,10,0.95); display: none; align-items: center; justify-content: center; padding: 20px; }
+  .lb.open { display: flex; }
+  .lb img { max-width: 90vw; max-height: 88vh; border-radius: var(--r); object-fit: contain; }
+  .lb-x { position: absolute; top: 16px; right: 20px; background: rgba(201,161,74,0.12); border: 1px solid rgba(201,161,74,0.3); color: var(--gold-light); width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 1rem; transition: background .2s; }
+  .lb-x:hover { background: var(--gold); color: var(--charcoal); }
+  .lb-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(201,161,74,0.12); border: 1px solid rgba(201,161,74,0.3); color: var(--gold-light); width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 1.3rem; transition: background .2s; }
+  .lb-nav:hover { background: var(--gold); color: var(--charcoal); }
+  .lb-prev { left: 14px; }
+  .lb-next { right: 14px; }
+
+  /* ══════════════════════════════════
+     COTIZACIÓN
+  ══════════════════════════════════ */
+  .quote { padding: 90px 0; background: var(--ivory); }
+  .quote-inner { display: grid; grid-template-columns: 1fr 1.1fr; gap: 60px; align-items: start; }
+  .quote-info { }
+  .quote-info .body-text { margin: 12px 0 28px; max-width: 400px; }
+  .q-perks { display: flex; flex-direction: column; gap: 13px; margin-bottom: 30px; }
+  .q-perk { display: flex; align-items: flex-start; gap: 13px; padding: 15px 17px; background: var(--gold-pale); border: 1px solid var(--border); border-radius: var(--r-sm); transition: border-color .2s; }
+  .q-perk:hover { border-color: rgba(201,161,74,0.45); }
+  .q-perk-ico { font-size: 1.4rem; flex-shrink: 0; }
+  .q-perk-txt strong { display: block; font-size: 0.82rem; font-weight: 700; color: var(--burg); font-family: 'Cinzel', serif; letter-spacing: 0.03em; }
+  .q-perk-txt span { font-size: 0.73rem; color: var(--muted); line-height: 1.55; }
+
+  .quote-form {
+    background: var(--burg); border-radius: 18px; padding: 36px;
+    box-shadow: var(--shadow-xl); position: relative; overflow: hidden;
+  }
+  .quote-form::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(to right, var(--gold), var(--gold-light), var(--gold)); }
+  /* Art Deco corner accent */
+  .quote-form::after {
+    content: '◆';
+    position: absolute; bottom: 18px; right: 20px;
+    font-size: 4rem; color: rgba(201,161,74,0.06); pointer-events: none;
+    font-family: 'Cinzel', serif;
+  }
+  .qf-title { font-family: 'Cinzel', serif; font-size: 1.5rem; font-weight: 600; color: var(--champagne); margin-bottom: 22px; letter-spacing: 0.04em; }
+  .qf-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+  .qf-group label { font-family: 'Cinzel', serif; font-size: 0.6rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); }
+  .qf-group input, .qf-group select, .qf-group textarea {
+    padding: 13px 15px; border: 1px solid rgba(201,161,74,0.2); border-radius: var(--r-sm);
+    background: rgba(245,237,212,0.05); font-family: 'Lato', sans-serif;
+    font-size: 0.85rem; font-weight: 300; color: var(--champagne); outline: none; -webkit-appearance: none;
+    transition: border-color .2s, box-shadow .2s;
+  }
+  .qf-group input::placeholder { color: rgba(245,237,212,0.3); }
+  .qf-group input:focus, .qf-group select:focus, .qf-group textarea:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,161,74,0.10); background: rgba(245,237,212,0.08); }
+  .qf-group select option { background: var(--burg-mid); color: var(--champagne); }
+  .qf-group textarea { height: 80px; resize: none; }
+  .qf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .price-calc {
+    background: rgba(201,161,74,0.08); border: 1px solid rgba(201,161,74,0.2);
+    border-radius: var(--r-sm); padding: 16px 18px; margin: 16px 0;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .pc-label { font-family: 'Cinzel', serif; font-size: 0.58rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(245,237,212,0.45); display: block; }
+  .pc-val { font-family: 'Cinzel', serif; font-size: 2rem; font-weight: 700; color: var(--gold); text-shadow: var(--glow-gold); display: block; line-height: 1; }
+  .pc-detail { font-size: 0.63rem; color: rgba(245,237,212,0.3); margin-top: 3px; display: block; }
+  .qf-note { font-size: 0.65rem; color: rgba(245,237,212,0.3); text-align: center; margin-top: 10px; line-height: 1.6; }
+
+  /* ══════════════════════════════════
+     TESTIMONIALES
+  ══════════════════════════════════ */
+  .reviews { padding: 90px 0; background: var(--champagne); }
+  .reviews-head { text-align: center; margin-bottom: 44px; }
+  .reviews-track-wrap { overflow: hidden; }
+  .reviews-track { display: flex; gap: 20px; transition: transform .5s cubic-bezier(.4,0,.2,1); }
+  .rev-card {
+    background: var(--ivory); border: 1px solid var(--border);
+    border-radius: 16px; padding: 28px; flex-shrink: 0;
+    width: calc(33.33% - 14px); box-shadow: var(--shadow);
+    transition: transform .2s, box-shadow .2s;
+  }
+  .rev-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+  .rev-stars { color: var(--gold); font-size: 0.88rem; letter-spacing: 2px; margin-bottom: 14px; }
+  .rev-quote {
+    font-family: 'Lato', sans-serif; font-style: italic; font-weight: 300;
+    font-size: 0.95rem; color: var(--text); line-height: 1.75;
+    margin-bottom: 20px; position: relative;
+  }
+  .rev-quote::before { content: '"'; font-family: 'Cinzel', serif; font-size: 3rem; color: rgba(201,161,74,0.2); position: absolute; top: -12px; left: -8px; line-height: 1; }
+  .rev-foot { display: flex; align-items: center; gap: 12px; }
+  .rev-avatar { width: 44px; height: 44px; border-radius: 50%; overflow: hidden; border: 2px solid var(--gold); flex-shrink: 0; }
+  .rev-avatar img { width: 100%; height: 100%; object-fit: cover; }
+  .rev-name { font-family: 'Cinzel', serif; font-size: 0.8rem; font-weight: 600; color: var(--burg); }
+  .rev-event { font-size: 0.65rem; background: rgba(201,161,74,0.12); color: var(--gold); padding: 2px 8px; border-radius: 20px; display: inline-block; margin-top: 3px; border: 1px solid var(--border); }
+  .reviews-nav { display: flex; justify-content: center; gap: 10px; margin-top: 28px; }
+  .rn-btn { width: 40px; height: 40px; border-radius: 50%; background: var(--ivory); border: 1px solid var(--border); color: var(--burg); display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 1.1rem; transition: all .2s; }
+  .rn-btn:hover { background: var(--gold); color: var(--charcoal); border-color: var(--gold); }
+
+  /* ══════════════════════════════════
+     FAQ
+  ══════════════════════════════════ */
+  .faq { padding: 90px 0; background: var(--ivory); }
+  .faq-inner { display: grid; grid-template-columns: 1fr 1.4fr; gap: 70px; align-items: start; }
+  .faq-info { position: sticky; top: 90px; }
+  .faq-info .body-text { margin: 12px 0 26px; }
+  .faq-list { display: flex; flex-direction: column; gap: 10px; }
+  .faq-item { background: var(--gold-pale); border: 1px solid var(--border); border-radius: var(--r-sm); overflow: hidden; transition: border-color .2s; }
+  .faq-item.open { border-color: var(--gold); }
+  .faq-q { display: flex; align-items: center; justify-content: space-between; padding: 16px 18px; cursor: pointer; font-family: 'Lato', sans-serif; font-size: 0.87rem; font-weight: 700; color: var(--burg); user-select: none; line-height: 1.4; gap: 12px; }
+  .faq-q svg { width: 18px; height: 18px; flex-shrink: 0; color: var(--gold); transition: transform .3s; }
+  .faq-item.open .faq-q svg { transform: rotate(45deg); }
+  .faq-a { font-size: 0.82rem; color: var(--muted); line-height: 1.8; font-weight: 300; max-height: 0; overflow: hidden; transition: max-height .35s ease, padding .35s; padding: 0 18px; }
+  .faq-item.open .faq-a { max-height: 300px; padding: 0 18px 16px; }
+
+  /* ══════════════════════════════════
+     UBICACIÓN
+  ══════════════════════════════════ */
+  .location { padding: 90px 0 0; background: var(--champagne); }
+  .location-head { text-align: center; margin-bottom: 40px; }
+  .location-inner { display: grid; grid-template-columns: 1fr 1.6fr; gap: 40px; align-items: start; }
+  .location-info { padding-bottom: 90px; }
+  .location-info p { font-size: 0.88rem; color: var(--muted); line-height: 1.8; margin: 12px 0 22px; font-weight: 300; }
+  .loc-cards { display: flex; flex-direction: column; gap: 10px; margin-bottom: 26px; }
+  .loc-card { display: flex; align-items: center; gap: 13px; padding: 13px 15px; background: var(--ivory); border: 1px solid var(--border); border-radius: var(--r-sm); transition: border-color .2s; }
+  .loc-card:hover { border-color: var(--gold); }
+  .loc-ico { font-size: 1.2rem; flex-shrink: 0; }
+  .loc-txt strong { display: block; font-family: 'Cinzel', serif; font-size: 0.75rem; font-weight: 600; color: var(--burg); letter-spacing: 0.04em; }
+  .loc-txt span   { font-size: 0.72rem; color: var(--muted); }
+  .map-wrap { height: 460px; border-radius: var(--r) var(--r) 0 0; overflow: hidden; box-shadow: var(--shadow-xl); border: 1px solid var(--border); border-bottom: none; }
+  .map-wrap iframe { width: 100%; height: 100%; border: none; }
+
+  /* ══════════════════════════════════
+     FOOTER
+  ══════════════════════════════════ */
+  .footer { background: var(--charcoal); padding: 54px 0 22px; border-top: 1px solid rgba(201,161,74,0.25); }
+  .footer-deco { text-align: center; font-family: 'Cinzel', serif; font-size: 0.58rem; font-weight: 500; letter-spacing: 0.4em; color: rgba(201,161,74,0.4); margin-bottom: 36px; }
+  .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 40px; padding-bottom: 32px; border-bottom: 1px solid rgba(245,237,212,0.06); margin-bottom: 20px; }
+  .footer-brand { font-family: 'Cinzel', serif; font-size: 1.4rem; font-weight: 700; color: var(--champagne); margin-bottom: 4px; letter-spacing: 0.06em; }
+  .footer-brand em { font-style: italic; color: var(--gold); font-weight: 400; }
+  .footer-tagline { font-size: 0.6rem; font-weight: 300; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(245,237,212,0.35); margin-bottom: 14px; display: block; }
+  .footer-about { font-size: 0.77rem; color: rgba(245,237,212,0.32); line-height: 1.75; margin-bottom: 18px; font-weight: 300; }
+  .footer-col-title { font-family: 'Cinzel', serif; font-size: 0.6rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+  .footer-links { display: flex; flex-direction: column; gap: 9px; }
+  .footer-links a { font-size: 0.78rem; color: rgba(245,237,212,0.38); transition: color .2s; font-weight: 300; }
+  .footer-links a:hover { color: var(--gold-light); }
+  .f-contact { display: flex; align-items: flex-start; gap: 8px; font-size: 0.76rem; color: rgba(245,237,212,0.38); margin-bottom: 9px; line-height: 1.55; font-weight: 300; }
+  .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+  .footer-copy { font-size: 0.67rem; color: rgba(245,237,212,0.15); }
+  .footer-copy a { color: var(--gold); }
+  .f-demo { font-size: 0.6rem; padding: 4px 10px; border-radius: 20px; border: 1px solid rgba(201,161,74,.18); color: rgba(201,161,74,.35); }
+
+  /* ══════════════════════════════════
+     WA FAB
+  ══════════════════════════════════ */
+  .wa-fab { position: fixed; bottom: 22px; right: 18px; z-index: 500; display: flex; align-items: center; gap: 9px; padding: 14px 20px; background: #25D366; color: white; border-radius: var(--r-pill); font-family: 'Cinzel', serif; font-size: 0.68rem; font-weight: 600; letter-spacing: .07em; box-shadow: 0 4px 24px rgba(37,211,102,0.50); transition: transform .25s, box-shadow .25s, background .2s; animation: fabPop .5s 1.2s both; }
+  .wa-fab svg { width: 20px; height: 20px; }
+  .wa-fab:hover { background: #1ebe5a; transform: translateY(-3px); box-shadow: 0 8px 30px rgba(37,211,102,0.6); }
+  .wa-pulse { position: absolute; inset: -3px; border-radius: var(--r-pill); background: #25D366; opacity: 0; z-index: -1; animation: waPulse 2.5s 2s infinite; }
+  @keyframes waPulse { 0%{opacity:.5;transform:scale(1)} 70%{opacity:0;transform:scale(1.18)} 100%{opacity:0;transform:scale(1.18)} }
+  @keyframes fabPop { from{opacity:0;transform:scale(.4) translateY(40px)} to{opacity:1;transform:scale(1) translateY(0)} }
+
+  /* ══════════════════════════════════
+     REVEAL
+  ══════════════════════════════════ */
+  .reveal { opacity: 0; transform: translateY(26px); transition: opacity .6s, transform .6s; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ══════════════════════════════════
+     RESPONSIVE
+  ══════════════════════════════════ */
+  @media (max-width: 1000px) {
+    .events-grid  { grid-template-columns: 1fr 1fr; }
+    .spaces-grid  { grid-template-columns: 1fr; }
+    .packages-grid{ grid-template-columns: 1fr 1fr; }
+    .addons-grid  { grid-template-columns: 1fr 1fr; }
+    .gallery-grid { grid-template-columns: repeat(2,1fr); grid-template-rows: 170px 170px 170px 170px; }
+    .g-item.wide  { grid-column: span 1; }
+    .quote-inner  { grid-template-columns: 1fr; }
+    .faq-inner    { grid-template-columns: 1fr; }
+    .faq-info     { position: static; }
+    .location-inner { grid-template-columns: 1fr; }
+    .map-wrap     { height: 300px; border-radius: var(--r); border: 1px solid var(--border); }
+    .location-info { padding-bottom: 0; }
+    .footer-grid  { grid-template-columns: 1fr 1fr; }
+    .footer-grid > div:first-child { grid-column: 1/-1; }
+    .rev-card     { width: calc(50% - 10px); }
+  }
+  @media (max-width: 700px) {
+    .nav-links { display: none; }
+    .nav-ham { display: flex; }
+    .events-grid  { grid-template-columns: 1fr; }
+    .packages-grid{ grid-template-columns: 1fr; }
+    .addons-grid  { grid-template-columns: 1fr 1fr; }
+    .qf-row       { grid-template-columns: 1fr; }
+    .footer-grid  { grid-template-columns: 1fr; }
+    .footer-grid > div:first-child { grid-column: auto; }
+    .rev-card     { width: calc(88vw); }
+    .wa-fab span  { display: none; }
+    .wa-fab       { padding: 15px; border-radius: 50%; }
+  }
+  @media (max-width: 480px) {
+    .addons-grid { grid-template-columns: 1fr; }
+  }
+  </style>
+</head>
+<body>
+
+<!-- ══════ NAVBAR ══════ -->
+<nav class="nav" id="nav">
+  <a href="#inicio" class="nav-logo">
+    <div class="nav-logo-name">Salón <em>La Ceiba</em></div>
+    <div class="nav-logo-sub">Eventos · Pinotepa Nacional, Oaxaca</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#eventos">Eventos</a></li>
+    <li><a href="#espacios">Espacios</a></li>
+    <li><a href="#paquetes">Paquetes</a></li>
+    <li><a href="#galeria">Galería</a></li>
+    <li><a href="#cotizar">Cotizar</a></li>
+    <li><a class="nav-cta" href="#cotizar">✦ Cotizar</a></li>
+  </ul>
+  <button class="nav-ham" id="navHam" aria-label="Menú"><span></span><span></span><span></span></button>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <a href="#eventos"  onclick="cm()">Tipos de Evento</a>
+  <a href="#espacios" onclick="cm()">Nuestros Espacios</a>
+  <a href="#paquetes" onclick="cm()">Paquetes y Precios</a>
+  <a href="#galeria"  onclick="cm()">Galería</a>
+  <a href="#cotizar"  onclick="cm()">Cotizar mi Evento</a>
+  <a href="#faq"      onclick="cm()">Preguntas Frecuentes</a>
+  <a class="m-cta" href="#cotizar" onclick="cm()">✦ Quiero Cotizar</a>
+</div>
+
+<!-- ══════ HERO ══════ -->
+<section class="hero" id="inicio">
+  <div class="hero-slides" id="heroSlides">
+    <div class="hero-slide active"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1400&q=88" alt="Salón de bodas"></div>
+    <div class="hero-slide"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=1400&q=88" alt="XV años"></div>
+    <div class="hero-slide"><img src="https://images.unsplash.com/photo-1478146059778-26cefd79f63d?w=1400&q=88" alt="Evento corporativo"></div>
+    <div class="hero-slide"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=1400&q=88" alt="Decoración salón"></div>
+    <div class="hero-slide"><img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=1400&q=88" alt="Banquete"></div>
+  </div>
+  <div class="hero-deco"></div>
+  <div class="corner-tl"></div>
+  <div class="corner-tr"></div>
+  <div class="corner-bl"></div>
+  <div class="corner-br"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">Pinotepa Nacional · Oaxaca · Est. 2012</div>
+    <h1 class="hero-h1">
+      LA CEIBA
+      <span class="sub-name">Salón de Eventos</span>
+    </h1>
+    <div class="hero-divider">
+      <div class="hero-divider-ico">◆ ◇ ◆</div>
+    </div>
+    <p class="hero-sub">Donde cada celebración se convierte en un recuerdo que dura para siempre. Bodas, XV años, graduaciones y eventos corporativos en el corazón de la Costa Oaxaqueña.</p>
+    <div class="hero-actions">
+      <a class="btn-gold" href="#cotizar">✦ Cotizar mi Evento</a>
+      <a class="btn-outline" href="#paquetes">Ver Paquetes</a>
+    </div>
+    <div class="hero-types">
+      <div class="htype active">💍 Bodas</div>
+      <div class="htype">👑 XV Años</div>
+      <div class="htype">🎓 Graduaciones</div>
+      <div class="htype">🎂 Cumpleaños</div>
+      <div class="htype">💼 Corporativo</div>
+      <div class="htype">🥳 Fiestas</div>
+    </div>
+  </div>
+
+  <button class="hero-arr arr-prev" id="heroPrev">‹</button>
+  <button class="hero-arr arr-next" id="heroNext">›</button>
+  <div class="hero-inds" id="heroInds"></div>
+</section>
+
+<!-- ══════ STRIP ══════ -->
+<div class="strip">
+  <div class="strip-track">
+    <span class="strip-item"><span class="strip-sep">◆</span> Bodas</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> XV Años</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> Graduaciones</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> Cumpleaños</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> Corporativo</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> Hasta 350 Personas</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> Salón · Jardín · Terraza</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> Catering Incluido</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> Bodas</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> XV Años</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> Graduaciones</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> Cumpleaños</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> Corporativo</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> Hasta 350 Personas</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> Salón · Jardín · Terraza</span>
+    <span class="strip-item"><span class="strip-sep">◆</span> Catering Incluido</span>
+  </div>
+</div>
+
+<!-- ══════ TIPOS DE EVENTO ══════ -->
+<section class="events-section" id="eventos">
+  <div class="container">
+    <div class="events-head reveal">
+      <div class="eyebrow">Lo que celebramos</div>
+      <h2 class="sec-title" style="margin-top:12px">Cada ocasión merece <em>ser especial</em></h2>
+      <div class="gold-rule center"><span class="gold-rule-diamond">◆</span></div>
+      <p class="body-text">Más de 12 años creando momentos únicos para familias de Pinotepa Nacional y toda la Costa Oaxaqueña.</p>
+    </div>
+    <div class="events-grid">
+
+      <div class="ev-card reveal">
+        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=700&q=82" alt="Boda" loading="lazy">
+        <div class="ev-overlay">
+          <div class="ev-ico">💍</div>
+          <div class="ev-type">Celebración de amor</div>
+          <div class="ev-name">Bodas &amp; Aniversarios</div>
+          <div class="ev-desc">El día más importante de tu vida merece el escenario perfecto. Ambientación personalizada, banquete y servicio de primera.</div>
+          <div class="ev-cap">👥 50–350 personas</div>
+        </div>
+      </div>
+
+      <div class="ev-card reveal">
+        <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=700&q=82" alt="XV años" loading="lazy">
+        <div class="ev-overlay">
+          <div class="ev-ico">👑</div>
+          <div class="ev-type">Tradición y elegancia</div>
+          <div class="ev-name">XV Años</div>
+          <div class="ev-desc">Una noche de cuento para la quinceañera. Decoración temática, pista iluminada, vals y recuerdos que duran toda la vida.</div>
+          <div class="ev-cap">👥 80–350 personas</div>
+        </div>
+      </div>
+
+      <div class="ev-card reveal">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=700&q=82" alt="Graduación" loading="lazy">
+        <div class="ev-overlay">
+          <div class="ev-ico">🎓</div>
+          <div class="ev-type">Logros que celebrar</div>
+          <div class="ev-name">Graduaciones</div>
+          <div class="ev-desc">Desde kínder hasta posgrado. Celebra el esfuerzo de tus estudiantes con una ceremonia y cena de gala que lo merece todo.</div>
+          <div class="ev-cap">👥 100–350 personas</div>
+        </div>
+      </div>
+
+      <div class="ev-card reveal">
+        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=700&q=82" alt="Cumpleaños" loading="lazy">
+        <div class="ev-overlay">
+          <div class="ev-ico">🎂</div>
+          <div class="ev-type">Festeja con estilo</div>
+          <div class="ev-name">Cumpleaños y Fiestas</div>
+          <div class="ev-desc">Cumpleaños infantiles, 50 años, jubilaciones o cualquier celebración. Adaptamos el espacio a tu visión y presupuesto.</div>
+          <div class="ev-cap">👥 30–250 personas</div>
+        </div>
+      </div>
+
+      <div class="ev-card reveal">
+        <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=700&q=82" alt="Corporativo" loading="lazy">
+        <div class="ev-overlay">
+          <div class="ev-ico">💼</div>
+          <div class="ev-type">Profesionalismo total</div>
+          <div class="ev-name">Eventos Corporativos</div>
+          <div class="ev-desc">Congresos, presentaciones, premiaciones, cenas de empresa. Equipamiento audiovisual, internet de alta velocidad y catering ejecutivo.</div>
+          <div class="ev-cap">👥 20–200 personas</div>
+        </div>
+      </div>
+
+      <div class="ev-card reveal">
+        <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=700&q=82" alt="Bautizo" loading="lazy">
+        <div class="ev-overlay">
+          <div class="ev-ico">🕊️</div>
+          <div class="ev-type">Momentos sagrados</div>
+          <div class="ev-name">Bautizos, Primera Comunión y más</div>
+          <div class="ev-desc">Eventos religiosos y familiares con la calidez que merecen. Decoración delicada, menú familiar y atención personalizada.</div>
+          <div class="ev-cap">👥 30–150 personas</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════ ESPACIOS ══════ -->
+<section class="spaces" id="espacios">
+  <div class="container">
+    <div class="spaces-head reveal" style="text-align:center; margin-bottom:48px">
+      <div class="eyebrow">Nuestros espacios</div>
+      <h2 class="sec-title" style="margin-top:12px">Tres ambientes para <em>cada celebración</em></h2>
+      <div class="gold-rule center"><span class="gold-rule-diamond">◆</span></div>
+      <p class="body-text" style="max-width:520px;margin:0 auto;">Cada espacio está diseñado para adaptarse a tu evento. Solos o combinados, ofrecemos la capacidad y elegancia que necesitas.</p>
+    </div>
+    <div class="spaces-grid">
+
+      <div class="space-card reveal">
+        <div class="space-img">
+          <img src="https://images.unsplash.com/photo-1587271315070-8b0ded2bcd1a?w=700&q=82" alt="Salón Principal" loading="lazy">
+          <div class="space-img-overlay"></div>
+          <div class="space-badge">Principal</div>
+        </div>
+        <div class="space-body">
+          <div class="space-name">Gran Salón La Ceiba</div>
+          <div class="space-desc">Nuestro espacio más imponente. Techos altos de 6 metros, piso de mármol travertino, iluminación LED controlada por DMX y climatización central. El escenario perfecto para grandes celebraciones.</div>
+          <div class="space-specs">
+            <div class="spec-item"><span class="spec-ico">👥</span><div class="spec-txt"><strong>Hasta 350</strong><span>personas sentadas</span></div></div>
+            <div class="spec-item"><span class="spec-ico">📐</span><div class="spec-txt"><strong>800 m²</strong><span>de superficie</span></div></div>
+            <div class="spec-item"><span class="spec-ico">🍽</span><div class="spec-txt"><strong>Banquete</strong><span>o coctel</span></div></div>
+            <div class="spec-item"><span class="spec-ico">🅿</span><div class="spec-txt"><strong>80 autos</strong><span>estacionamiento</span></div></div>
+          </div>
+          <div class="space-amenities">
+            <span class="amen-tag">🎵 Sistema de sonido</span>
+            <span class="amen-tag">🎬 Pantalla 4K</span>
+            <span class="amen-tag">💡 Iluminación DMX</span>
+            <span class="amen-tag">❄️ A/C central</span>
+            <span class="amen-tag">🚽 Baños VIP</span>
+            <span class="amen-tag">🔌 WiFi</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-card reveal">
+        <div class="space-img">
+          <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=700&q=82" alt="Jardín" loading="lazy">
+          <div class="space-img-overlay"></div>
+          <div class="space-badge">Jardín</div>
+        </div>
+        <div class="space-body">
+          <div class="space-name">Jardín Las Bugambilias</div>
+          <div class="space-desc">Un jardín tropical exuberante rodeado de bugambilias, palmeras y luz de luna. Ideal para ceremonias al aire libre, cocteles, recepciones y bodas simbólicas bajo las estrellas del sur de México.</div>
+          <div class="space-specs">
+            <div class="spec-item"><span class="spec-ico">👥</span><div class="spec-txt"><strong>Hasta 200</strong><span>personas sentadas</span></div></div>
+            <div class="spec-item"><span class="spec-ico">📐</span><div class="spec-txt"><strong>1,200 m²</strong><span>de jardín</span></div></div>
+            <div class="spec-item"><span class="spec-ico">🌙</span><div class="spec-txt"><strong>Nocturno</strong><span>o diurno</span></div></div>
+            <div class="spec-item"><span class="spec-ico">🌧</span><div class="spec-txt"><strong>Cubierta</strong><span>para lluvia</span></div></div>
+          </div>
+          <div class="space-amenities">
+            <span class="amen-tag">🌺 Jardín natural</span>
+            <span class="amen-tag">💡 Iluminación ambiental</span>
+            <span class="amen-tag">⛺ Carpa disponible</span>
+            <span class="amen-tag">🎵 Audio exterior</span>
+            <span class="amen-tag">🌊 Fuente ornamental</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-card reveal">
+        <div class="space-img">
+          <img src="https://images.unsplash.com/photo-1551818255-e6e10975bc17?w=700&q=82" alt="Terraza" loading="lazy">
+          <div class="space-img-overlay"></div>
+          <div class="space-badge">Terraza</div>
+        </div>
+        <div class="space-body">
+          <div class="space-name">Terraza El Mirador</div>
+          <div class="space-desc">Terraza semiabierta con vista panorámica al centro de Pinotepa Nacional. Perfecta para cocktails pre-boda, reuniones íntimas, brindis de empresa o como extensión del salón principal.</div>
+          <div class="space-specs">
+            <div class="spec-item"><span class="spec-ico">👥</span><div class="spec-txt"><strong>Hasta 80</strong><span>personas</span></div></div>
+            <div class="spec-item"><span class="spec-ico">📐</span><div class="spec-txt"><strong>180 m²</strong><span>de terraza</span></div></div>
+            <div class="spec-item"><span class="spec-ico">🌅</span><div class="spec-txt"><strong>Vista 360°</strong><span>al centro</span></div></div>
+            <div class="spec-item"><span class="spec-ico">🥂</span><div class="spec-txt"><strong>Ideal</strong><span>cocteles</span></div></div>
+          </div>
+          <div class="space-amenities">
+            <span class="amen-tag">🌆 Vista panorámica</span>
+            <span class="amen-tag">🍾 Barra integrada</span>
+            <span class="amen-tag">💡 Tiras LED</span>
+            <span class="amen-tag">🎵 Música ambiental</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════ PAQUETES ══════ -->
+<section class="packages" id="paquetes">
+  <div class="container">
+    <div class="packages-head reveal">
+      <div class="eyebrow" style="color:var(--gold-light);">Nuestras propuestas</div>
+      <h2 class="sec-title light" style="margin-top:12px">Paquetes pensados <em>para ti</em></h2>
+      <div class="gold-rule center" style="justify-content:center"><span class="gold-rule-diamond">◆</span></div>
+      <p class="body-text" style="color:rgba(245,237,212,0.55);max-width:520px;margin:0 auto;">Cada paquete es una base que adaptamos a tu evento. Ningún evento es igual y nosotros lo sabemos.</p>
+    </div>
+    <div class="packages-grid">
+
+      <!-- Esencial -->
+      <div class="pkg-card reveal">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1478146059778-26cefd79f63d?w=500&q=80" alt="Esencial" loading="lazy">
+          <div class="pkg-img-ov"></div>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-name">Esencial</div>
+          <div class="pkg-sub">Para comenzar con elegancia</div>
+          <div class="pkg-features">
+            <div class="pf"><span class="pf-check">✦</span> Salón principal hasta 6 horas</div>
+            <div class="pf"><span class="pf-check">✦</span> Mesas y sillas de acero inoxidable</div>
+            <div class="pf"><span class="pf-check">✦</span> Mantelería blanca o marfil</div>
+            <div class="pf"><span class="pf-check">✦</span> Sistema de audio básico</div>
+            <div class="pf"><span class="pf-check">✦</span> Estacionamiento para 80 autos</div>
+            <div class="pf"><span class="pf-check">✦</span> Personal de servicio (4 personas)</div>
+            <div class="pf pf-no"><span class="pf-check">✗</span> Decoración floral incluida</div>
+            <div class="pf pf-no"><span class="pf-check">✗</span> Catering / Banquete</div>
+            <div class="pf pf-no"><span class="pf-check">✗</span> DJ / Música en vivo</div>
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price"><span class="pkg-price-num">$6,500</span><span class="pkg-price-per">MXN desde</span></div>
+            <button class="btn-pkg secondary" onclick="selPkg('Esencial', 6500)">Cotizar este paquete</button>
+            <div class="pkg-note">* Precio base. Varía según asistentes y fecha.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Elegance (featured) -->
+      <div class="pkg-card featured reveal">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=500&q=80" alt="Elegance" loading="lazy">
+          <div class="pkg-img-ov"></div>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-name">Elegance</div>
+          <div class="pkg-sub">El más solicitado para bodas y XV</div>
+          <div class="pkg-features">
+            <div class="pf"><span class="pf-check">✦</span> Salón principal hasta 8 horas</div>
+            <div class="pf"><span class="pf-check">✦</span> Menaje completo (vajilla, cristalería)</div>
+            <div class="pf"><span class="pf-check">✦</span> Mantelería de color a elegir</div>
+            <div class="pf"><span class="pf-check">✦</span> Decoración floral de centro de mesa</div>
+            <div class="pf"><span class="pf-check">✦</span> Sistema de iluminación DMX</div>
+            <div class="pf"><span class="pf-check">✦</span> DJ profesional (6h) + sonido HD</div>
+            <div class="pf"><span class="pf-check">✦</span> Menú banquete 3 tiempos (p/persona)</div>
+            <div class="pf"><span class="pf-check">✦</span> Personal de servicio (8 personas)</div>
+            <div class="pf pf-no"><span class="pf-check">✗</span> Fotografía / Video profesional</div>
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price"><span class="pkg-price-num">$18,000</span><span class="pkg-price-per">MXN desde</span></div>
+            <button class="btn-pkg primary" onclick="selPkg('Elegance', 18000)">Cotizar este paquete</button>
+            <div class="pkg-note">* Precio base para 100 personas.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gran Ceiba -->
+      <div class="pkg-card reveal">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=500&q=80" alt="Gran Ceiba" loading="lazy">
+          <div class="pkg-img-ov"></div>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-name">Gran Ceiba</div>
+          <div class="pkg-sub">La experiencia completa y sin límites</div>
+          <div class="pkg-features">
+            <div class="pf"><span class="pf-check">✦</span> Los 3 espacios: salón + jardín + terraza</div>
+            <div class="pf"><span class="pf-check">✦</span> Hasta 12 horas de uso exclusivo</div>
+            <div class="pf"><span class="pf-check">✦</span> Decoración floral premium completa</div>
+            <div class="pf"><span class="pf-check">✦</span> DJ + animador + pista de luz</div>
+            <div class="pf"><span class="pf-check">✦</span> Menú banquete 5 tiempos + barra libre</div>
+            <div class="pf"><span class="pf-check">✦</span> Fotografía + video profesional</div>
+            <div class="pf"><span class="pf-check">✦</span> Coordinadora de evento dedicada</div>
+            <div class="pf"><span class="pf-check">✦</span> Pastel o mesa de dulces</div>
+            <div class="pf"><span class="pf-check">✦</span> Recuerdos personalizados incluidos</div>
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price"><span class="pkg-price-num">$45,000</span><span class="pkg-price-per">MXN desde</span></div>
+            <button class="btn-pkg secondary" onclick="selPkg('Gran Ceiba (All-Inclusive)', 45000)">Cotizar este paquete</button>
+            <div class="pkg-note">* Precio base para 150 personas.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════ SERVICIOS ADICIONALES ══════ -->
+<section class="addons" id="servicios">
+  <div class="container">
+    <div class="addons-head reveal">
+      <div class="eyebrow">A la carta</div>
+      <h2 class="sec-title" style="margin-top:12px">Servicios <em>adicionales</em></h2>
+      <div class="gold-rule center"><span class="gold-rule-diamond">◆</span></div>
+      <p class="body-text" style="max-width:500px;margin:0 auto;">Complementa tu paquete o crea tu evento desde cero con nuestros servicios a la carta. Todo bajo un mismo techo.</p>
+    </div>
+    <div class="addons-grid">
+      <div class="addon-card reveal"><span class="addon-ico">🌸</span><div class="addon-name">Decoración Floral</div><div class="addon-desc">Centros de mesa, arcos, pérgolas y detalles florales según la temática de tu evento.</div><div class="addon-price">Desde $2,500 <small>MXN</small></div></div>
+      <div class="addon-card reveal"><span class="addon-ico">🍽</span><div class="addon-name">Banquete &amp; Catering</div><div class="addon-desc">Menús desde 3 hasta 7 tiempos. Cocina oaxaqueña, continental o fusión. Servicio de meseros incluido.</div><div class="addon-price">Desde $180 <small>MXN/persona</small></div></div>
+      <div class="addon-card reveal"><span class="addon-ico">🎵</span><div class="addon-name">DJ Profesional</div><div class="addon-desc">DJs con equipo propio, iluminación, máquina de humo y experiencia en toda clase de eventos.</div><div class="addon-price">Desde $4,500 <small>MXN</small></div></div>
+      <div class="addon-card reveal"><span class="addon-ico">📸</span><div class="addon-name">Foto &amp; Video</div><div class="addon-desc">Fotógrafo profesional, video cinematográfico, photobooth y drone aéreo. Entrega en álbum digital.</div><div class="addon-price">Desde $6,000 <small>MXN</small></div></div>
+      <div class="addon-card reveal"><span class="addon-ico">🎂</span><div class="addon-name">Pasteles y Dulcería</div><div class="addon-desc">Pastel personalizado de varios pisos, candy bar y mesa de postres. Diseños únicos para tu evento.</div><div class="addon-price">Desde $1,200 <small>MXN</small></div></div>
+      <div class="addon-card reveal"><span class="addon-ico">🎤</span><div class="addon-name">Animador / MC</div><div class="addon-desc">Animador de fiestas, maestro de ceremonias o presentador corporativo. Dinamiza tu evento.</div><div class="addon-price">Desde $2,000 <small>MXN</small></div></div>
+      <div class="addon-card reveal"><span class="addon-ico">🚐</span><div class="addon-name">Transporte de Invitados</div><div class="addon-desc">Camionetas y autobuses para traslado de invitados desde y hacia el evento. Servicio seguro.</div><div class="addon-price">Desde $1,800 <small>MXN</small></div></div>
+      <div class="addon-card reveal"><span class="addon-ico">🎁</span><div class="addon-name">Recuerdos Personalizados</div><div class="addon-desc">Souvenirs con nombre y fecha del evento: figuras, velas, imanes, libretas y más. Diseño incluido.</div><div class="addon-price">Desde $35 <small>MXN/pieza</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ GALERÍA ══════ -->
+<section class="gallery" id="galeria">
+  <div class="container">
+    <div class="gallery-head reveal">
+      <div class="eyebrow">Momentos eternos</div>
+      <h2 class="sec-title" style="margin-top:12px">Galería de <em>celebraciones</em></h2>
+      <div class="gold-rule center"><span class="gold-rule-diamond">◆</span></div>
+      <p class="body-text" style="max-width:480px;margin:0 auto;">Cada foto es una historia real que sucedió aquí. Tú serás la próxima.</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="g-item wide" data-src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1000&q=90">
+        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=700&q=82" alt="Boda" loading="lazy">
+        <div class="g-ov"><span class="g-lab">Boda de ensueño</span></div>
+      </div>
+      <div class="g-item tall" data-src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800&q=90">
+        <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=400&q=80" alt="XV años" loading="lazy">
+        <div class="g-ov"><span class="g-lab">XV Años</span></div>
+      </div>
+      <div class="g-item" data-src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800&q=90">
+        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=400&q=80" alt="Decoración" loading="lazy">
+        <div class="g-ov"><span class="g-lab">Decoración floral</span></div>
+      </div>
+      <div class="g-item" data-src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=800&q=90">
+        <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=400&q=80" alt="Banquete" loading="lazy">
+        <div class="g-ov"><span class="g-lab">Banquete gala</span></div>
+      </div>
+      <div class="g-item wide" data-src="https://images.unsplash.com/photo-1478146059778-26cefd79f63d?w=1000&q=90">
+        <img src="https://images.unsplash.com/photo-1478146059778-26cefd79f63d?w=700&q=82" alt="Corporativo" loading="lazy">
+        <div class="g-ov"><span class="g-lab">Evento corporativo</span></div>
+      </div>
+      <div class="g-item" data-src="https://images.unsplash.com/photo-1551818255-e6e10975bc17?w=800&q=90">
+        <img src="https://images.unsplash.com/photo-1551818255-e6e10975bc17?w=400&q=80" alt="Terraza" loading="lazy">
+        <div class="g-ov"><span class="g-lab">Terraza El Mirador</span></div>
+      </div>
+      <div class="g-item" data-src="https://images.unsplash.com/photo-1587271315070-8b0ded2bcd1a?w=800&q=90">
+        <img src="https://images.unsplash.com/photo-1587271315070-8b0ded2bcd1a?w=400&q=80" alt="Salón" loading="lazy">
+        <div class="g-ov"><span class="g-lab">Gran Salón La Ceiba</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="lb" id="lb">
+  <div class="lb-x" id="lbX">✕</div>
+  <div class="lb-nav lb-prev" id="lbPrev">‹</div>
+  <img src="" alt="" id="lbImg">
+  <div class="lb-nav lb-next" id="lbNext">›</div>
+</div>
+
+<!-- ══════ COTIZACIÓN ══════ -->
+<section class="quote" id="cotizar">
+  <div class="container">
+    <div class="quote-inner">
+      <div class="quote-info reveal">
+        <div class="eyebrow">Hagamos tu sueño realidad</div>
+        <h2 class="sec-title" style="margin-top:12px">Cotiza tu <em>evento hoy</em></h2>
+        <div class="gold-rule"><span class="gold-rule-diamond">◆</span></div>
+        <p class="body-text">Sin compromisos. Sin letras pequeñas. Cuéntanos de tu evento y te preparamos una propuesta personalizada en menos de 2 horas.</p>
+        <div class="q-perks">
+          <div class="q-perk"><span class="q-perk-ico">⚡</span><div class="q-perk-txt"><strong>Respuesta en 2 horas</strong><span>Te enviamos cotización detallada con desglose completo.</span></div></div>
+          <div class="q-perk"><span class="q-perk-ico">🗓</span><div class="q-perk-txt"><strong>Visita guiada sin costo</strong><span>Ven a conocer los espacios con tu familia antes de decidir.</span></div></div>
+          <div class="q-perk"><span class="q-perk-ico">💳</span><div class="q-perk-txt"><strong>Pagos a plazos cómodos</strong><span>Apartado con solo el 30%. Resto en cuotas hasta la fecha del evento.</span></div></div>
+          <div class="q-perk"><span class="q-perk-ico">📆</span><div class="q-perk-txt"><strong>Fechas disponibles todo el año</strong><span>Incluimos fines de semana, días festivos y temporada alta.</span></div></div>
+          <div class="q-perk"><span class="q-perk-ico">🏆</span><div class="q-perk-txt"><strong>12 años de experiencia</strong><span>Más de 800 eventos realizados con éxito en la Costa Oaxaqueña.</span></div></div>
+        </div>
+      </div>
+
+      <div class="quote-form reveal">
+        <div class="qf-title">✦ Solicitar Cotización</div>
+        <div class="qf-row">
+          <div class="qf-group">
+            <label>Nombre completo</label>
+            <input type="text" id="q-nombre" placeholder="Tu nombre">
+          </div>
+          <div class="qf-group">
+            <label>WhatsApp</label>
+            <input type="tel" id="q-tel" placeholder="954 ···-····">
+          </div>
+        </div>
+        <div class="qf-group">
+          <label>Tipo de evento</label>
+          <select id="q-evento" onchange="calcCot()">
+            <option value="">— Elige tu evento —</option>
+            <option value="boda">💍 Boda o Aniversario</option>
+            <option value="xv">👑 XV Años / Quinceañera</option>
+            <option value="grad">🎓 Graduación</option>
+            <option value="cumple">🎂 Cumpleaños / Fiesta</option>
+            <option value="corp">💼 Evento Corporativo</option>
+            <option value="bautizo">🕊️ Bautizo / Primera Comunión</option>
+            <option value="otro">🎉 Otro evento</option>
+          </select>
+        </div>
+        <div class="qf-group">
+          <label>Paquete de interés</label>
+          <select id="q-paquete" onchange="calcCot()">
+            <option value="0">— Elige un paquete —</option>
+            <option value="6500">Esencial — desde $6,500</option>
+            <option value="18000">Elegance — desde $18,000</option>
+            <option value="45000">Gran Ceiba (All-Inclusive) — desde $45,000</option>
+            <option value="0">Quiero cotización personalizada</option>
+          </select>
+        </div>
+        <div class="qf-row">
+          <div class="qf-group">
+            <label>Número de invitados</label>
+            <select id="q-pax" onchange="calcCot()">
+              <option value="0">Selecciona</option>
+              <option value="50">Hasta 50 personas</option>
+              <option value="100">50 – 100 personas</option>
+              <option value="150">100 – 150 personas</option>
+              <option value="200">150 – 200 personas</option>
+              <option value="250">200 – 250 personas</option>
+              <option value="300">250 – 300 personas</option>
+              <option value="350">Más de 300 personas</option>
+            </select>
+          </div>
+          <div class="qf-group">
+            <label>Fecha tentativa</label>
+            <input type="date" id="q-fecha">
+          </div>
+        </div>
+        <div class="qf-group">
+          <label>Cuéntanos más de tu evento</label>
+          <textarea id="q-nota" placeholder="Ej: sería una boda religiosa con recepción en jardín, queremos incluir música en vivo, nos casamos en diciembre..."></textarea>
+        </div>
+        <div class="price-calc">
+          <div>
+            <span class="pc-label">Estimado de inversión</span>
+            <span class="pc-val" id="pcVal">—</span>
+            <span class="pc-detail" id="pcDetail">Elige paquete e invitados</span>
+          </div>
+          <div style="font-size:2.5rem">✦</div>
+        </div>
+        <button class="btn-wa" onclick="enviarCot()">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a3.178 3.178 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.464 3.48z"/></svg>
+          Enviar solicitud por WhatsApp
+        </button>
+        <p class="qf-note">✦ Sin compromisos. Te respondemos con una propuesta detallada en menos de 2 horas en horario de atención.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ TESTIMONIALES ══════ -->
+<section class="reviews">
+  <div class="container">
+    <div class="reviews-head reveal">
+      <div class="eyebrow">Historias reales</div>
+      <h2 class="sec-title" style="margin-top:12px">Lo que dicen quienes <em>nos eligieron</em></h2>
+      <div class="gold-rule center"><span class="gold-rule-diamond">◆</span></div>
+    </div>
+    <div class="reviews-track-wrap">
+      <div class="reviews-track" id="revTrack">
+
+        <div class="rev-card">
+          <div class="rev-stars">★★★★★</div>
+          <div class="rev-quote">Organizamos nuestra boda en La Ceiba y fue la decisión más acertada. La coordinadora estuvo con nosotros desde la primera cita hasta el último vals. El jardín iluminado de noche fue mágico.</div>
+          <div class="rev-foot">
+            <div class="rev-avatar"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="" loading="lazy"></div>
+            <div><div class="rev-name">Valeria &amp; Rodrigo C.</div><span class="rev-event">Boda · Paq. Gran Ceiba</span></div>
+          </div>
+        </div>
+
+        <div class="rev-card">
+          <div class="rev-stars">★★★★★</div>
+          <div class="rev-quote">Los XV de mi hija superaron todo lo que imaginamos. La decoración floral era espectacular, el DJ mantuvo la pista llena toda la noche y el banquete quedó delicioso. Vale cada peso.</div>
+          <div class="rev-foot">
+            <div class="rev-avatar"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&q=80" alt="" loading="lazy"></div>
+            <div><div class="rev-name">Patricia Fuentes</div><span class="rev-event">XV Años · Paq. Elegance</span></div>
+          </div>
+        </div>
+
+        <div class="rev-card">
+          <div class="rev-stars">★★★★★</div>
+          <div class="rev-quote">Realizamos la graduación de nuestra generación en La Ceiba. El equipo de sonido y la pantalla 4K fueron perfectos para la ceremonia. La cena estuvo a otro nivel. Los estudiantes quedaron felices.</div>
+          <div class="rev-foot">
+            <div class="rev-avatar"><img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=80&q=80" alt="" loading="lazy"></div>
+            <div><div class="rev-name">Prof. Marco Vásquez</div><span class="rev-event">Graduación · 180 personas</span></div>
+          </div>
+        </div>
+
+        <div class="rev-card">
+          <div class="rev-stars">★★★★★</div>
+          <div class="rev-quote">Contra todo lo que me habían dicho que en Pinotepa no había buenos salones, La Ceiba nos dejó sin palabras. Muy profesionales, el espacio es hermoso y el precio fue justo. ¡Gracias de todo corazón!</div>
+          <div class="rev-foot">
+            <div class="rev-avatar"><img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=80&q=80" alt="" loading="lazy"></div>
+            <div><div class="rev-name">Lucía Mendoza</div><span class="rev-event">Cumpleaños 50 años</span></div>
+          </div>
+        </div>
+
+        <div class="rev-card">
+          <div class="rev-stars">★★★★★</div>
+          <div class="rev-quote">Tuvimos nuestro congreso regional en La Ceiba y cumplió con todo: proyector, WiFi estable, catering ejecutivo y salones adaptados para talleres. El staff fue muy atento y profesional en todo momento.</div>
+          <div class="rev-foot">
+            <div class="rev-avatar"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=80" alt="" loading="lazy"></div>
+            <div><div class="rev-name">Ing. Diana Torres</div><span class="rev-event">Congreso Regional · 120 pers.</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="reviews-nav">
+      <div class="rn-btn" id="rnPrev">‹</div>
+      <div class="rn-btn" id="rnNext">›</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ FAQ ══════ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="faq-inner">
+      <div class="faq-info reveal">
+        <div class="eyebrow">Resolvemos tus dudas</div>
+        <h2 class="sec-title" style="margin-top:12px">Preguntas <em>frecuentes</em></h2>
+        <div class="gold-rule"><span class="gold-rule-diamond">◆</span></div>
+        <p class="body-text">Organizamos cientos de eventos y estas son las dudas que más se repiten. Si la tuya no está, escríbenos.</p>
+        <div style="margin-top:26px">
+          <a class="btn-gold" href="https://wa.me/529541230000?text=Hola%20Sal%C3%B3n%20La%20Ceiba%2C%20tengo%20una%20duda%20sobre%20su%20sal%C3%B3n." target="_blank" rel="noopener">
+            ✦ Preguntar por WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-q">¿Con cuánto tiempo de anticipación debo apartar la fecha? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+          <div class="faq-a">Lo recomendable es apartar tu fecha con al menos 6 meses de anticipación para eventos grandes como bodas o XV años, especialmente para fines de semana de temporada alta (diciembre, Semana Santa y agosto). Para eventos entre semana o con menor número de invitados, 3 meses suelen ser suficientes. Contáctanos para revisar disponibilidad sin compromisos.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">¿Cuánto necesito para apartar la fecha? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+          <div class="faq-a">Para reservar tu fecha necesitas un anticipo del 30% del paquete elegido. El resto puedes liquidarlo en cuotas mensuales acordadas hasta 30 días antes del evento. Aceptamos transferencia bancaria, depósito o efectivo. Te damos un recibo oficial por cada pago.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">¿Puedo traer mi propia música o decoración? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+          <div class="faq-a">Sí. Puedes contratar tu propio DJ, banda, decorador o fotógrafo externo. Solo solicitamos que el personal externo cumpla con nuestras políticas de operación (coordinación previa, horarios de montaje, etc.). También ofrecemos nuestros propios proveedores certificados si prefieres el servicio completo en un solo lugar.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">¿Tiene estacionamiento el salón? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+          <div class="faq-a">Sí. Contamos con estacionamiento privado y vigilado con capacidad para 80 automóviles, completamente gratuito para todos los invitados. Adicionalmente, tenemos convenio con un estacionamiento público a 200 metros para eventos con más de 80 vehículos.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">¿Qué pasa si llueve en mi evento al aire libre? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+          <div class="faq-a">Todos nuestros espacios al aire libre cuentan con sistema de carpa retráctil de emergencia y se puede trasladar el evento al salón principal sin costo adicional si las condiciones climáticas lo requieren. Tenemos un protocolo de lluvia establecido que activamos si el pronóstico es desfavorable. Tu evento está protegido.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">¿Hasta qué hora pueden terminar los eventos? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+          <div class="faq-a">El horario estándar es hasta las 2:00 AM para eventos de viernes y sábado, y hasta las 12:00 AM para días entre semana y domingos. Ofrecemos extensión de horario hasta las 4:00 AM (sujeto a disponibilidad y reglamento municipal) con un costo adicional. Esto se coordina con anticipación en el contrato.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">¿Puedo llevar mi propio pastel o bebidas? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+          <div class="faq-a">El pastel de celebración puede ser traído de externa sin ningún costo adicional. Las bebidas tienen una tarifa de descorche si no se contratan con nosotros, misma que se establece en el contrato. Consulta las condiciones exactas al momento de tu cotización personalizada.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ UBICACIÓN ══════ -->
+<section class="location" id="ubicacion">
+  <div class="container">
+    <div class="location-head reveal">
+      <div class="eyebrow">Encuéntranos</div>
+      <h2 class="sec-title" style="margin-top:12px">Visítanos en <em>Pinotepa Nacional</em></h2>
+      <div class="gold-rule center"><span class="gold-rule-diamond">◆</span></div>
+    </div>
+    <div class="location-inner">
+      <div class="location-info reveal">
+        <p>Ubicados en una de las avenidas principales de Santiago Pinotepa Nacional, con fácil acceso desde la carretera costera 200 y amplio estacionamiento propio.</p>
+        <div class="loc-cards">
+          <div class="loc-card"><span class="loc-ico">📍</span><div class="loc-txt"><strong>Dirección</strong><span>Blvd. Independencia #310, Col. Centro<br>Santiago Pinotepa Nacional, Oax. 71600</span></div></div>
+          <div class="loc-card"><span class="loc-ico">📱</span><div class="loc-txt"><strong>WhatsApp / Teléfono</strong><span>(954) 123-0000 · Respuesta en &lt; 2 horas</span></div></div>
+          <div class="loc-card"><span class="loc-ico">✉️</span><div class="loc-txt"><strong>Correo</strong><span>eventos@salonlaceiba.com.mx</span></div></div>
+          <div class="loc-card"><span class="loc-ico">📸</span><div class="loc-txt"><strong>Redes sociales</strong><span>@SalonLaCeibaPinotepa</span></div></div>
+          <div class="loc-card"><span class="loc-ico">🕐</span><div class="loc-txt"><strong>Horario de oficina</strong><span>Lun–Sáb 9:00 AM – 7:00 PM · Dom solo con cita previa</span></div></div>
+          <div class="loc-card"><span class="loc-ico">🅿</span><div class="loc-txt"><strong>Estacionamiento</strong><span>Privado, vigilado y gratuito · 80 cajones</span></div></div>
+        </div>
+        <a class="btn-gold" href="https://www.google.com/maps/search/salon+de+eventos+Santiago+Pinotepa+Nacional/@16.3411,-98.0536,16z" target="_blank" rel="noopener">
+          ✦ Abrir en Google Maps
+        </a>
+      </div>
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3791.4!2d-98.0536871!3d16.3411824!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85b947d7e5c0d155%3A0xb8f4aa9d29e7c13f!2sSantiago%20Pinotepa%20Nacional%2C%20Oaxaca!5e0!3m2!1ses!2smx!4v1700000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Salón La Ceiba"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ FOOTER ══════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-deco">✦ &nbsp;·&nbsp; Salón La Ceiba &nbsp;·&nbsp; ✦ &nbsp;·&nbsp; Pinotepa Nacional &nbsp;·&nbsp; ✦ &nbsp;·&nbsp; Desde 2012 &nbsp;·&nbsp; ✦</div>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Salón <em>La Ceiba</em></div>
+        <span class="footer-tagline">Salón de Eventos · Pinotepa Nacional, Oaxaca</span>
+        <p class="footer-about">Más de 12 años creando recuerdos inolvidables para familias de la Costa Oaxaqueña. Bodas, XV años, graduaciones, cumpleaños y eventos corporativos.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Eventos</div>
+        <div class="footer-links">
+          <a href="#eventos">Bodas y Aniversarios</a>
+          <a href="#eventos">XV Años</a>
+          <a href="#eventos">Graduaciones</a>
+          <a href="#eventos">Cumpleaños</a>
+          <a href="#eventos">Corporativos</a>
+          <a href="#paquetes">Ver todos los paquetes</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Contacto</div>
+        <div class="f-contact"><span>📍</span><span>Blvd. Independencia #310, Centro<br>Pinotepa Nacional, Oax. 71600</span></div>
+        <div class="f-contact"><span>📱</span><span>(954) 123-0000</span></div>
+        <div class="f-contact"><span>✉️</span><span>eventos@salonlaceiba.com.mx</span></div>
+        <div class="f-contact"><span>🕐</span><span>Lun–Sáb 9:00 – 19:00 hrs</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Salón La Ceiba · Diseñado por <a href="#">AngelManuelGS</a></div>
+      <div class="f-demo">Demo de portafolio freelance</div>
+    </div>
+  </div>
+</footer>
+
+<!-- WA FAB -->
+<a class="wa-fab" href="https://wa.me/529541230000?text=Hola%20Sal%C3%B3n%20La%20Ceiba%2C%20quiero%20cotizar%20un%20evento%20✦" target="_blank" rel="noopener">
+  <div class="wa-pulse"></div>
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a3.178 3.178 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.464 3.48z"/></svg>
+  <span>Cotizar evento</span>
+</a>
+
+<script>
+/* ─ Navbar ─ */
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 50), {passive:true});
+const navHam = document.getElementById('navHam');
+const mobMenu= document.getElementById('mobMenu');
+navHam.addEventListener('click', () => mobMenu.classList.toggle('open'));
+function cm() { mobMenu.classList.remove('open'); }
+document.addEventListener('click', e => { if (!nav.contains(e.target) && !mobMenu.contains(e.target)) cm(); });
+
+/* ─ Hero slideshow ─ */
+const slides = document.querySelectorAll('.hero-slide');
+const indsEl = document.getElementById('heroInds');
+let cur = 0, ht;
+slides.forEach((_, i) => {
+  const d = document.createElement('div'); d.className = 'hi' + (i===0?' active':'');
+  d.addEventListener('click', () => { goTo(i); resetHT(); });
+  indsEl.appendChild(d);
+});
+function goTo(n) {
+  slides[cur].classList.remove('active');
+  document.querySelectorAll('.hi')[cur].classList.remove('active');
+  cur = (n + slides.length) % slides.length;
+  slides[cur].classList.add('active');
+  document.querySelectorAll('.hi')[cur].classList.add('active');
+}
+function next()   { goTo(cur + 1); }
+function startHT(){ ht = setInterval(next, 6000); }
+function resetHT(){ clearInterval(ht); startHT(); }
+document.getElementById('heroNext').addEventListener('click', () => { next(); resetHT(); });
+document.getElementById('heroPrev').addEventListener('click', () => { goTo(cur-1); resetHT(); });
+startHT();
+
+/* ─ Hero event type pills ─ */
+document.querySelectorAll('.htype').forEach(pill => {
+  pill.addEventListener('click', () => {
+    document.querySelectorAll('.htype').forEach(p => p.classList.remove('active'));
+    pill.classList.add('active');
+  });
+});
+
+/* ─ Select package from card ─ */
+function selPkg(name, price) {
+  const sel = document.getElementById('q-paquete');
+  for (let i=0; i<sel.options.length; i++) {
+    if (sel.options[i].text.startsWith(name.split(' ')[0])) { sel.selectedIndex = i; break; }
+  }
+  calcCot();
+  document.getElementById('cotizar').scrollIntoView({behavior:'smooth'});
+  setTimeout(() => document.getElementById('q-nombre').focus(), 700);
+}
+
+/* ─ Cotización calculator ─ */
+function calcCot() {
+  const pkg  = parseInt(document.getElementById('q-paquete').value) || 0;
+  const paxV = parseInt(document.getElementById('q-pax').value)     || 0;
+  const valEl= document.getElementById('pcVal');
+  const detEl= document.getElementById('pcDetail');
+  const paxSel= document.getElementById('q-pax');
+  const pkgSel= document.getElementById('q-paquete');
+  if (!pkg) { valEl.textContent='—'; detEl.textContent='Elige paquete e invitados'; return; }
+  // Rough multiplier based on guests
+  const paxMult = paxV <= 50 ? 0.7 : paxV <= 100 ? 1 : paxV <= 150 ? 1.3 : paxV <= 200 ? 1.6 : paxV <= 250 ? 1.9 : paxV <= 300 ? 2.2 : 2.6;
+  const est = Math.round(pkg * paxMult / 1000) * 1000;
+  valEl.textContent = est > 0 ? '$' + est.toLocaleString('es-MX') + ' MXN' : 'A consultar';
+  const pkgTxt = pkgSel.options[pkgSel.selectedIndex]?.text.split(' —')[0] || '';
+  const paxTxt = paxSel.options[paxSel.selectedIndex]?.text || '';
+  detEl.textContent = pkgTxt + (paxTxt ? ' · ' + paxTxt : '');
+}
+
+/* ─ Enviar cotización ─ */
+function enviarCot() {
+  const nombre  = document.getElementById('q-nombre').value.trim();
+  const tel     = document.getElementById('q-tel').value.trim();
+  const evEl    = document.getElementById('q-evento');
+  const pkgEl   = document.getElementById('q-paquete');
+  const paxEl   = document.getElementById('q-pax');
+  const fecha   = document.getElementById('q-fecha').value;
+  const nota    = document.getElementById('q-nota').value.trim();
+  const ev  = evEl.options[evEl.selectedIndex]?.text || 'Sin especificar';
+  const pkg = pkgEl.options[pkgEl.selectedIndex]?.text.split(' — ')[0] || 'Sin especificar';
+  const pax = paxEl.options[paxEl.selectedIndex]?.text || 'Sin especificar';
+
+  if (!nombre) { alert('Por favor ingresa tu nombre. ✦'); return; }
+
+  let fechaTxt = 'Por definir';
+  if (fecha) {
+    const [y,m,d] = fecha.split('-');
+    const meses = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+    fechaTxt = `${d} de ${meses[+m-1]} de ${y}`;
+  }
+
+  const est = document.getElementById('pcVal').textContent;
+
+  const msg = [
+    `✦ *Solicitud de Cotización — Salón La Ceiba*`,
+    ``,
+    `🎉 *Tipo de evento:* ${ev}`,
+    `📦 *Paquete de interés:* ${pkg}`,
+    `👥 *Invitados:* ${pax}`,
+    `📅 *Fecha tentativa:* ${fechaTxt}`,
+    `💰 *Estimado calculado:* ${est}`,
+    ``,
+    `👤 *Nombre:* ${nombre}`,
+    tel ? `📱 *WhatsApp:* ${tel}` : '',
+    nota ? `📝 *Detalles:* ${nota}` : '',
+    ``,
+    `_¿Pueden enviarme una propuesta completa? ¡Gracias!_`
+  ].filter(Boolean).join('\n');
+
+  window.open(`https://wa.me/529541230000?text=${encodeURIComponent(msg)}`, '_blank');
+}
+
+/* ─ Date min ─ */
+const fi = document.getElementById('q-fecha');
+const tm = new Date(); tm.setDate(tm.getDate()+1);
+fi.min = tm.toISOString().split('T')[0];
+
+/* ─ Reviews slider ─ */
+const revTrack = document.getElementById('revTrack');
+const revCards = revTrack.querySelectorAll('.rev-card');
+let rIdx = 0;
+function rPerView() { return window.innerWidth>1000?3:window.innerWidth>700?2:1; }
+function rCardW()   { return revCards[0].offsetWidth + 20; }
+function slideTo(n) {
+  const max = revCards.length - rPerView();
+  rIdx = Math.max(0, Math.min(n, max));
+  revTrack.style.transform = `translateX(-${rIdx * rCardW()}px)`;
+}
+document.getElementById('rnNext').addEventListener('click', () => slideTo(rIdx+1));
+document.getElementById('rnPrev').addEventListener('click', () => slideTo(rIdx-1));
+window.addEventListener('resize', () => slideTo(rIdx));
+
+/* ─ Lightbox ─ */
+const lb    = document.getElementById('lb');
+const lbImg = document.getElementById('lbImg');
+const gItems= Array.from(document.querySelectorAll('#galleryGrid .g-item'));
+let gCur = 0;
+function openLb(i) { gCur=i; lbImg.src=gItems[gCur].dataset.src; lb.classList.add('open'); document.body.style.overflow='hidden'; }
+function closeLb() { lb.classList.remove('open'); document.body.style.overflow=''; lbImg.src=''; }
+function navLb(d)  { gCur=(gCur+d+gItems.length)%gItems.length; lbImg.src=''; setTimeout(()=>lbImg.src=gItems[gCur].dataset.src,40); }
+gItems.forEach((el,i) => el.addEventListener('click',()=>openLb(i)));
+document.getElementById('lbX').addEventListener('click', closeLb);
+document.getElementById('lbPrev').addEventListener('click', ()=>navLb(-1));
+document.getElementById('lbNext').addEventListener('click', ()=>navLb(1));
+lb.addEventListener('click', e => { if(e.target===lb) closeLb(); });
+document.addEventListener('keydown', e => {
+  if(!lb.classList.contains('open')) return;
+  if(e.key==='Escape') closeLb();
+  if(e.key==='ArrowLeft') navLb(-1);
+  if(e.key==='ArrowRight') navLb(1);
+});
+
+/* ─ FAQ accordion ─ */
+document.querySelectorAll('.faq-item').forEach(item => {
+  item.querySelector('.faq-q').addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+
+/* ─ Scroll reveal ─ */
+const obs = new IntersectionObserver(es => {
+  es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.10 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+/* ─ Img lazy fade ─ */
+document.querySelectorAll('img[loading="lazy"]').forEach(img => {
+  img.style.opacity='0'; img.style.transition='opacity .45s';
+  if(img.complete) img.style.opacity='1';
+  else img.addEventListener('load', () => img.style.opacity='1');
+});
+</script>
+</body>
+</html>
